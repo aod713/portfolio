@@ -1,13 +1,17 @@
 import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
-const nextConfig: NextConfig = {
-  // Enables React strict mode for highlighting potential problems in development.
-  reactStrictMode: true,
+export default function nextConfig(phase: string): NextConfig {
+  return {
+    // Keep production builds from overwriting files used by the running dev server.
+    distDir: phase === PHASE_DEVELOPMENT_SERVER ? ".next-dev" : ".next",
 
-  // Images are served from /public, so no remote image domains are required.
-  images: {
-    remotePatterns: [],
-  },
-};
+    // Enables React strict mode for highlighting potential problems in development.
+    reactStrictMode: true,
 
-export default nextConfig;
+    // Images are served from /public, so no remote image domains are required.
+    images: {
+      remotePatterns: [],
+    },
+  };
+}

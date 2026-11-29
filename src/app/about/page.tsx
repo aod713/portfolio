@@ -15,10 +15,8 @@ export const metadata = { title: "About Me" };
 const services = [
   { number: "01.", title: "Website Design & Development" },
   { number: "02.", title: "Brand Identity Design" },
-  { number: "03.", title: "Mobile App Development" },
-  { number: "04.", title: "UI/UX & Product Design" },
-  { number: "05.", title: "AI Chatbots & Integrations" },
-  { number: "06.", title: "Business Workflow Automation" },
+  { number: "03.", title: "UI/UX & Product Design" },
+  { number: "04.", title: "Responsive Front-End Development" },
 ];
 
 /** FAQ accordion items. */
@@ -26,13 +24,13 @@ const faqs = [
   {
     question: "What services do you provide?",
     answer:
-      "Everything a business needs to exist online: brand identity, website design and development, mobile apps (design, frontend and backend), UI/UX, AI chatbots and workflow automations. One person, end to end.",
+      "UI/UX and product design, brand identity, and website design and development — from Figma to a launched, responsive website. One person, end to end.",
     open: true,
   },
   {
     question: "How much experience do you have?",
     answer:
-      "4+ years building production web and mobile applications across fintech, eCommerce and internal tools — including work for Ecobank Nigeria, TechVerse and Devnnova.",
+      "4+ years building production websites and web applications across fintech, eCommerce and internal tools — including work for Ecobank Nigeria, TechVerse and Devnnova.",
     open: false,
   },
   {
@@ -89,13 +87,13 @@ export default function AboutPage() {
                     Digital Products
                   </>
                 }
-                text="I'm Aminuodun Prosper — a full-stack developer with 4+ years shipping production web and mobile products across fintech, eCommerce and internal tools. I take your idea from Figma design to deployed, documented code: brand, website, app and the automations that run them."
+                text="I'm Aminuodun Prosper — a UI/UX designer and web developer with 4+ years shipping production websites and web apps across fintech, eCommerce and internal tools. I take your idea from Figma design to deployed, documented code."
               />
               <ul className="list-style-one two-column gap-y-5 pb-[30px]">
                 <li>Branding &amp; UI/UX Design</li>
                 <li>Web Development</li>
-                <li>Mobile App Development</li>
-                <li>AI &amp; Business Automations</li>
+                <li>Responsive Websites</li>
+                <li>Design Systems</li>
               </ul>
               <Link href={routes.about} className="theme-btn">
                 Learn More <i className="far fa-angle-right" />

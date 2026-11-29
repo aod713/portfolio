@@ -2,16 +2,23 @@
 
 import { useEffect, useState } from "react";
 
+/** True once the first page load has finished; later route changes skip the spinner. */
+let hasLoadedOnce = false;
+
 /**
  * Preloader – the full-screen spinner shown until the page has loaded.
  * It fades out shortly after mount (the React equivalent of the jQuery
  * `$(window).on('load')` fade in the previous implementation).
  */
 export function Preloader() {
-  const [hidden, setHidden] = useState(false);
+  const [hidden, setHidden] = useState(hasLoadedOnce);
 
   useEffect(() => {
-    const timer = setTimeout(() => setHidden(true), 400);
+    if (hasLoadedOnce) return;
+    const timer = setTimeout(() => {
+      hasLoadedOnce = true;
+      setHidden(true);
+    }, 400);
     return () => clearTimeout(timer);
   }, []);
 

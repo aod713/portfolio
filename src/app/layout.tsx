@@ -22,9 +22,9 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Aminu Daniel - Full-Stack Developer | Web, Mobile, Branding & Automations",
+  title: "Aminu Daniel - UI/UX Designer & Web Developer",
   description:
-    "AOD  DANIEL (Aminu Daniel) builds brands, websites, mobile apps and business automations for startups and small businesses — design to deployed code, end to end.",
+    "AOD  DANIEL (Aminu Daniel) designs and builds user-friendly, high-performing websites for startups and small businesses — from UI/UX design to deployed code.",
   icons: {
     icon: "/assets/images/favicon.png",
   },

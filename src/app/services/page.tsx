@@ -57,12 +57,12 @@ export default function ServicesPage() {
                     Real <span className="text-primary">Problem Solutions</span> Experience
                   </>
                 }
-                text="I design it, build it and launch it — brand, website, mobile app and the automations that keep your business running."
+                text="I design it, build it and launch it — UI/UX, brand and a fast, responsive website."
               />
               <ul className="list-style-two pb-[50px]">
                 <li>4+ Years Of Experience</li>
-                <li>Web, Mobile &amp; Branding</li>
-                <li>AI &amp; Workflow Automations</li>
+                <li>UI/UX Design</li>
+                <li>Web Development</li>
               </ul>
               <Link href={routes.about} className="theme-btn">
                 Learn More <i className="far fa-angle-right" />

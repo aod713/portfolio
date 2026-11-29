@@ -33,11 +33,11 @@ export default function HomeOnePage() {
                 Hello, i&apos;m
               </span>
               <h1 className="mb-5 max-lg:text-[45px]">
-                <b>Aminu Daniel</b> full-stack developer
+                <b>Aminu Daniel</b> UI/UX designer &amp; web developer
               </h1>
               <p className="mb-8">
-                I build brands, websites, mobile apps and the automations that run
-                them — end to end, for startups and small businesses.
+                I design and build user-friendly, high-performing websites —
+                from UI/UX to production code, for startups and small businesses.
               </p>
               <div className="flex flex-wrap items-center gap-6">
                 <Link href={routes.contact} className="theme-btn">
@@ -90,13 +90,13 @@ export default function HomeOnePage() {
                       Digital Products
                     </>
                   }
-                  text="Full-stack developer with 4+ years shipping production web and mobile products across fintech, eCommerce and internal tools. I take your idea from Figma design to deployed, documented code — one person, the whole stack."
+                  text="UI/UX designer and web developer with 4+ years shipping production websites and web apps across fintech, eCommerce and internal tools. I take your idea from Figma design to deployed, documented code."
                 />
                 <ul className="list-style-one two-column gap-y-5">
                   <li>Branding &amp; UI/UX Design</li>
                   <li>Web Development</li>
-                  <li>Mobile App Development</li>
-                  <li>AI &amp; Business Automations</li>
+                  <li>Responsive Websites</li>
+                  <li>Design Systems</li>
                 </ul>
                 <div className="mt-8 flex flex-wrap gap-10">
                   <div className="flex items-center gap-3">
@@ -237,7 +237,7 @@ export default function HomeOnePage() {
                       Let&apos;s Explore Popular <span className="text-primary">Skills &amp; Experience</span>
                     </>
                   }
-                  text="React, Next.js and React Native on the frontend; Node.js and NestJS on the backend; Figma for design; n8n and LLM APIs for automation. One stack, zero hand-offs."
+                  text="Figma for design; React and Next.js for the frontend; Node.js and NestJS on the backend. One person, zero hand-offs between design and code."
                 />
                 <Link href={routes.about} className="theme-btn">
                   Learn More <i className="far fa-angle-right" />
@@ -278,7 +278,7 @@ export default function HomeOnePage() {
           </Reveal>
           <div className="space-y-12">
             {featuredProjects.map((project, i) => (
-              <div key={i} className="grid items-center gap-10 lg:grid-cols-2">
+              <div key={project.href} className="grid items-center gap-10 lg:grid-cols-2">
                 <Reveal
                   animation="fadeInLeft"
                   delay={0.2}
@@ -288,7 +288,7 @@ export default function HomeOnePage() {
                     src={project.img}
                     alt={project.title}
                     width={720}
-                    height={480}
+                    height={400}
                     className="h-auto w-full rounded-2xl"
                   />
                 </Reveal>
@@ -301,8 +301,14 @@ export default function HomeOnePage() {
                       </a>
                     </h2>
                     <p className="mb-6">{project.desc}</p>
-                    <a href={project.href} target="_blank" rel="noopener noreferrer" className="details-btn">
-                      <i className="far fa-arrow-right" />
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Visit ${project.title} website`}
+                      className="details-btn"
+                    >
+                      <i className="far fa-arrow-right" aria-hidden="true" />
                     </a>
                   </div>
                 </Reveal>
@@ -311,7 +317,7 @@ export default function HomeOnePage() {
           </div>
           <Reveal delay={0.2} className="mt-14 text-center">
             <Link href={routes.projects} className="theme-btn">
-              View More Projects <i className="far fa-angle-right" />
+              View Projects <i className="far fa-angle-right" aria-hidden="true" />
             </Link>
           </Reveal>
         </Container>
@@ -384,8 +390,8 @@ export default function HomeOnePage() {
               />
               <ul className="list-style-two">
                 <li>4+ Years Of Experience</li>
-                <li>Web, Mobile &amp; Branding</li>
-                <li>AI &amp; Workflow Automations</li>
+                <li>UI/UX Design</li>
+                <li>Web Development</li>
                 <li>Fixed Quotes, No Surprises</li>
               </ul>
             </Reveal>

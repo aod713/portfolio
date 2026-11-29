@@ -11,18 +11,16 @@ import { blogPosts } from "@/lib/data/home";
 export const metadata = { title: "Blog" };
 
 const categories = [
+  "UI/UX Design",
   "Web Design",
-  "Mobile Apps",
   "Brand Identity Design",
   "Web Development",
-  "Business Automation",
-  "AI Integrations",
 ];
 
 const latestNews = [
   {
     img: "/assets/images/widgets/news1.jpg",
-    title: "How Small Businesses Save Hours With Simple Automations",
+    title: "Five UI/UX Fixes That Make Small Business Websites Convert",
     date: "July 2026",
   },
   {
@@ -32,7 +30,7 @@ const latestNews = [
   },
   {
     img: "/assets/images/widgets/news3.jpg",
-    title: "What To Prepare Before Building Your First App",
+    title: "What To Prepare Before Building Your First Website",
     date: "July 2026",
   },
 ];
@@ -40,10 +38,8 @@ const latestNews = [
 const popularTags = [
   "Branding",
   "Development",
-  "Automation",
-  "AI",
+  "UI/UX",
   "Websites",
-  "Mobile Apps",
 ];
 
 export default function BlogPage() {
@@ -199,7 +195,7 @@ export default function BlogPage() {
                   }}
                 >
                   <span className="sub-title">Get A Quote</span>
-                  <h4 className="my-4">Need A Website, App Or Automation?</h4>
+                  <h4 className="my-4">Need A Website Or UI/UX Design?</h4>
                   <Link href={routes.contact} className="theme-btn">
                     Hire Me <i className="far fa-angle-right" />
                   </Link>
